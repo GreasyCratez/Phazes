@@ -1,0 +1,18 @@
+{
+  "name": "Phazes",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Phzs",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/phazes-arm32.so",
+  "file64": "VST/phazes-arm64.so",
+  "description": "Phase distortion synthesizer in the manner of the 1980s digital polysynths. A sine wave is read at an uneven speed, and how uneven is the Shape: at zero a pure sine, at full a saw, a square, a pulse or a resonant sweep, with no filter anywhere. Two lines a voice, each with two waves that can alternate cycle by cycle, its own shape and loudness envelopes, tuning and pan; a detuned twin of every line, ring and cross modulation, noise, a sub oscillator, vibrato, a shape LFO in time with the MPC, chorus, delay and reverb. Eight voices, 100 programs.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

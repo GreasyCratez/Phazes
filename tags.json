@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "phazes",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "phase-distortion",
+    "digital",
+    "polyphonic",
+    "vintage",
+    "bass",
+    "pads",
+    "keys",
+    "bells"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
